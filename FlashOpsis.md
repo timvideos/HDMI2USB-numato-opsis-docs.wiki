@@ -8,7 +8,7 @@ git checkout opsis-prod
 
 wget https://raw.githubusercontent.com/timvideos/HDMI2USB-misoc-firmware/master/scripts/bootstrap.sh
 chmod u+x bootstrap.sh    
-LINX_PASSPHRASE=saferxilinxpassword ./bootstrap.sh
+./bootstrap.sh
 source HDMI2USB-misoc-firmware/scripts/setup-env.sh
 cd ~/HDMI2USB-misoc-firmware
 source scripts/setup-env.sh
