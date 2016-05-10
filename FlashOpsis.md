@@ -6,10 +6,7 @@ git checkout opsis-prod
 ./opsis-update.sh 
 
 
-wget https://raw.githubusercontent.com/timvideos/HDMI2USB-misoc-firmware/master/scripts/bootstrap.sh
-chmod u+x bootstrap.sh    
-./bootstrap.sh
-source HDMI2USB-misoc-firmware/scripts/setup-env.sh
+wget -O- https://raw.githubusercontent.com/timvideos/HDMI2USB-misoc-firmware/master/scripts/bootstrap.sh | bash
 cd ~/HDMI2USB-misoc-firmware
 source scripts/setup-env.sh
 export BOARD=opsis
