@@ -3,6 +3,7 @@ The Opsis as shipped from Numato will appear under Linux as follows;
  * When booting it will appear as ID 2a19:5440 with no serial number
  * Once booted it will appear as ID 2a19:5442 with serial number equal to the MAC address of your board and as a UVC camera + CDC serial port.
 
+This is what the dmesg output looks like on Linux;
 ```
 [1763773.282010] usb 3-4.4: new high-speed USB device number 65 using xhci_hcd
 [1763773.383555] usb 3-4.4: New USB device found, idVendor=2a19, idProduct=5440
